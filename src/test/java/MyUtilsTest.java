@@ -8,15 +8,15 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 public class MyUtilsTest {
-
     @Test
+     //test Es Traspas
     void testEsTraspas() {
         assertTrue(MyUtils.esTraspas(2020));
         assertFalse(MyUtils.esTraspas(2019));
         assertTrue(MyUtils.esTraspas(2000));
         assertFalse(MyUtils.esTraspas(1900));
     }
-
+    //test Es Primer
     @Test
     void testEsPrimer() {
         assertTrue(MyUtils.esPrimer(2));
@@ -25,14 +25,14 @@ public class MyUtilsTest {
         assertFalse(MyUtils.esPrimer(1));
         assertFalse(MyUtils.esPrimer(57));
     }
-
+//test Factorial
     @Test
     void testFactorial() {
         assertEquals(1, MyUtils.factorial(0));
         assertEquals(1, MyUtils.factorial(1));
         assertEquals(120, MyUtils.factorial(5));
     }
-
+//testF actorial Negatiu
     @Test
     void testFactorialNegatiu() {
         assertThrows(IllegalArgumentException.class, () -> MyUtils.factorial(-1));
